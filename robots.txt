@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+
+Sitemap: https://mrbrown098.github.io/skillvault/sitemap.xml

@@ -3,32 +3,36 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Skill Vault | PDF Books &amp; Courses for Students</title>
-  <meta name="description" content="Skill Vault sells affordable PDF books and courses: business, computer science, cyber security, machine learning and trading. Student friendly prices.">
+  <title>Skill Vault | Skill Bundles in PDF: Design, Video, MS Office, Accounting, Ethical Hacking &amp; More</title>
+  <meta name="description" content="Skill Vault packs 8-10 focused PDFs per topic into one affordable bundle: graphic designing, video editing, MS Office, accounting, ethical hacking, computer basics, machine learning, trading and more.">
+  <meta name="keywords" content="PDF courses Pakistan, graphic designing course, video editing course, MS Office course, accounting course, ethical hacking course, basic computer course, trading PDFs, machine learning books, learn skills online">
+  <meta name="author" content="Skill Vault">
   <meta name="theme-color" content="#050816">
+  <link rel="canonical" href="https://mrbrown098.github.io/skillvault/">
 
   <!-- Open Graph (WhatsApp / Facebook sharing).
-       EDIT: if your live address is different, change the two URLs below. -->
+       EDIT: if your live address changes, update the two URLs below and in sitemap.xml, robots.txt. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Skill Vault">
-  <meta property="og:title" content="Skill Vault | PDF Books &amp; Courses for Students">
-  <meta property="og:description" content="Learn business, computer science, cyber security, machine learning and trading with affordable PDF books.">
+  <meta property="og:title" content="Skill Vault | Complete Skill Bundles in PDF">
+  <meta property="og:description" content="One bundle, one complete skill. 8-10 focused PDFs per topic, private delivery on Google Drive.">
   <meta property="og:url" content="https://mrbrown098.github.io/skillvault/">
   <meta property="og:image" content="https://mrbrown098.github.io/skillvault/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="apple-touch-icon" href="assets/icon-192.png">
 
-  <!-- Fonts (display=swap so text shows immediately on slow internet) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"Skill Vault","url":"https://mrbrown098.github.io/skillvault/","logo":"https://mrbrown098.github.io/skillvault/assets/icon-192.png","description":"Digital PDF skill bundles for students and professionals."}
+  </script>
 </head>
 <body>
   <a class="skip" href="#products">Skip to products</a>
@@ -43,6 +47,7 @@
         <span></span><span></span><span></span>
       </button>
       <nav class="nav__links" id="navLinks" aria-label="Main">
+        <a href="#solutions">Solutions</a>
         <a href="#products">Products</a>
         <a href="#how">How to Buy</a>
         <a href="#faq">FAQ</a>
@@ -53,84 +58,138 @@
 
   <main id="top">
     <!-- ============ HERO ============ -->
-    <!-- The gradient on .hero is the fallback: it is always visible,
-         and the 3D canvas is drawn on top only if WebGL + Three.js work. -->
+    <!-- The gradient on .hero is the fallback; the 3D canvas fades in on top only if it loads. -->
     <section class="hero" id="hero">
       <canvas id="scene" aria-hidden="true"></canvas>
       <div class="wrap hero__content">
-        <p class="eyebrow" data-reveal>Digital books &amp; courses</p>
-        <h1 data-reveal>Unlock Skills That <span class="grad">Pay You Back</span></h1>
-        <p class="hero__tag" data-reveal>Business, computer science, cyber security, machine learning and trading. Learn from PDF books at student friendly prices, at your own pace.</p>
+        <p class="eyebrow" data-reveal>Complete skill bundles in PDF</p>
+        <h1 data-reveal>One Bundle. <span class="grad">One Complete Skill.</span></h1>
+        <p class="hero__tag" data-reveal>Stop searching for scattered files. Each Skill Vault bundle brings together 8-10 focused PDFs on a single topic, organised in the right order and priced for students.</p>
         <div class="hero__cta" data-reveal>
-          <a class="btn btn--primary" href="#products">Browse Products</a>
-          <a class="btn btn--ghost" href="#how">How to Buy</a>
+          <a class="btn btn--primary" href="#solutions">Find Your Bundle</a>
+          <a class="btn btn--ghost" href="#how">How It Works</a>
         </div>
+        <ul class="hero__proof" data-reveal>
+          <li>8-10 PDFs per bundle</li>
+          <li>Private Google Drive delivery</li>
+          <li>Works on any phone</li>
+        </ul>
       </div>
-      <a class="hero__scroll" href="#why" aria-label="Scroll down"><span></span></a>
+      <a class="hero__scroll" href="#solutions" aria-label="Scroll down"><span></span></a>
     </section>
 
-    <!-- ============ WHY ============ -->
-    <section class="section" id="why">
+    <!-- ============ TRUST STRIP ============ -->
+    <section class="strip" aria-label="Highlights">
+      <div class="wrap strip__grid">
+        <div><strong class="js-count">12</strong><span>Skill bundles</span></div>
+        <div><strong>8-10</strong><span>PDFs in each course bundle</span></div>
+        <div><strong>Private</strong><span>Delivery to your own Gmail only</span></div>
+        <div><strong>Any phone</strong><span>Learn at your own pace</span></div>
+      </div>
+    </section>
+
+    <!-- ============ SOLUTIONS (problem -> bundle) ============ -->
+    <section class="section" id="solutions">
       <div class="wrap">
-        <h2 class="section__title" data-reveal>Why <span class="grad">Skill Vault</span></h2>
+        <p class="section__kicker" data-reveal>Start with your goal</p>
+        <h2 class="section__title" data-reveal>What problem do you want to <span class="grad">solve?</span></h2>
+        <p class="section__sub" data-reveal>Skip the confusion. Pick the goal that matches you and we will show the bundles built for it.</p>
         <div class="grid grid--4">
-          <article class="glass tile" data-reveal>
-            <div class="tile__icon" aria-hidden="true">&#9889;</div>
-            <h3>Fast Access</h3>
-            <p>Get your private PDF link soon after your payment is confirmed.</p>
-          </article>
-          <article class="glass tile" data-reveal>
-            <div class="tile__icon" aria-hidden="true">&#127891;</div>
-            <h3>Student Friendly Prices</h3>
-            <p>Low prices made for students, so learning never feels out of reach.</p>
-          </article>
-          <article class="glass tile" data-reveal>
-            <div class="tile__icon" aria-hidden="true">&#128214;</div>
-            <h3>Learn At Your Pace</h3>
-            <p>Read on your phone anytime. No deadlines, no pressure.</p>
-          </article>
-          <article class="glass tile" data-reveal>
-            <div class="tile__icon" aria-hidden="true">&#128274;</div>
-            <h3>Private &amp; Secure</h3>
-            <p>Files are shared only with your Gmail address, never posted publicly.</p>
-          </article>
+          <a class="glass solution" href="#products" data-goto-filter="business" data-reveal>
+            <span class="solution__icon" aria-hidden="true">&#128176;</span>
+            <h3>&ldquo;I need a way to earn.&rdquo;</h3>
+            <p>Business ideas, accounting and trading knowledge to build income step by step.</p>
+            <span class="solution__go">See business bundles &rarr;</span>
+          </a>
+          <a class="glass solution" href="#products" data-goto-filter="creative" data-reveal>
+            <span class="solution__icon" aria-hidden="true">&#127912;</span>
+            <h3>&ldquo;I want a skill clients pay for.&rdquo;</h3>
+            <p>Graphic designing and video editing, the freelance skills in daily demand.</p>
+            <span class="solution__go">See creative bundles &rarr;</span>
+          </a>
+          <a class="glass solution" href="#products" data-goto-filter="office" data-reveal>
+            <span class="solution__icon" aria-hidden="true">&#128188;</span>
+            <h3>&ldquo;I need job-ready basics.&rdquo;</h3>
+            <p>Computer basics and MS Office, the foundation every office and exam expects.</p>
+            <span class="solution__go">See office bundles &rarr;</span>
+          </a>
+          <a class="glass solution" href="#products" data-goto-filter="tech" data-reveal>
+            <span class="solution__icon" aria-hidden="true">&#129302;</span>
+            <h3>&ldquo;I want to go deep in tech.&rdquo;</h3>
+            <p>Computer science, cyber security, ethical hacking, machine learning and mobile software.</p>
+            <span class="solution__go">See tech bundles &rarr;</span>
+          </a>
         </div>
       </div>
     </section>
 
     <!-- ============ PRODUCTS ============ -->
-    <!-- Cards are generated from the PRODUCTS array in js/main.js -->
-    <section class="section" id="products">
+    <!-- Cards and filter buttons are generated from js/main.js -->
+    <section class="section section--alt" id="products">
       <div class="wrap">
-        <h2 class="section__title" data-reveal>Our <span class="grad">Products</span></h2>
-        <p class="section__sub" data-reveal>Tap Buy on any product to see how to pay and get your PDF.</p>
+        <p class="section__kicker" data-reveal>The library</p>
+        <h2 class="section__title" data-reveal>Skill <span class="grad">Bundles</span></h2>
+        <p class="section__sub" data-reveal>Each course bundle packs 8-10 PDFs on one topic. Tap Buy now to see the payment steps.</p>
+        <div class="filters" id="filters" role="group" aria-label="Filter bundles by category"></div>
         <div class="grid grid--products" id="productGrid">
-          <!-- Shown only if JavaScript is blocked -->
-          <noscript><p class="glass" style="padding:1rem">Please enable JavaScript to see products, or send us an SMS to ask for the list.</p></noscript>
+          <noscript><p class="glass" style="padding:1rem">Please enable JavaScript to see the bundles, or send us an SMS to ask for the full list.</p></noscript>
+        </div>
+        <p class="empty" id="emptyMsg" hidden>No bundles in this category yet.</p>
+      </div>
+    </section>
+
+    <!-- ============ WHY ============ -->
+    <section class="section" id="why">
+      <div class="wrap">
+        <p class="section__kicker" data-reveal>Why Skill Vault</p>
+        <h2 class="section__title" data-reveal>Built to remove the <span class="grad">learning headache</span></h2>
+        <div class="grid grid--4">
+          <article class="glass tile" data-reveal>
+            <div class="tile__icon" aria-hidden="true">&#128230;</div>
+            <h3>Complete, not scattered</h3>
+            <p>One bundle covers a whole skill from basics to practice, so you always know what to study next.</p>
+          </article>
+          <article class="glass tile" data-reveal>
+            <div class="tile__icon" aria-hidden="true">&#127891;</div>
+            <h3>Student friendly prices</h3>
+            <p>Priced low on purpose. Quality learning should not need a big budget.</p>
+          </article>
+          <article class="glass tile" data-reveal>
+            <div class="tile__icon" aria-hidden="true">&#128214;</div>
+            <h3>Learn at your own pace</h3>
+            <p>Read on your phone, offline or online. No deadlines, no subscriptions.</p>
+          </article>
+          <article class="glass tile" data-reveal>
+            <div class="tile__icon" aria-hidden="true">&#128274;</div>
+            <h3>Private and secure</h3>
+            <p>Your files are shared only with your own Gmail account, never posted publicly.</p>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- ============ HOW TO BUY ============ -->
-    <section class="section" id="how">
+    <section class="section section--alt" id="how">
       <div class="wrap">
+        <p class="section__kicker" data-reveal>Simple and manual</p>
         <h2 class="section__title" data-reveal>How to <span class="grad">Buy</span></h2>
+        <p class="section__sub" data-reveal>No account, no card, no app. Four steps from your phone.</p>
         <ol class="steps">
           <li class="glass step" data-reveal>
             <span class="step__num">1</span>
-            <div><h3>Choose a book</h3><p>Pick the product you want and tap <strong>Buy</strong>.</p></div>
+            <div><h3>Choose your bundle</h3><p>Pick a bundle and tap <strong>Buy now</strong> to see the price.</p></div>
           </li>
           <li class="glass step" data-reveal>
             <span class="step__num">2</span>
-            <div><h3>Send payment</h3><p>Send the price to our JazzCash number: <strong class="js-jazzcash">YOUR_JAZZCASH_NUMBER</strong></p></div>
+            <div><h3>Send payment</h3><p>Send the amount by JazzCash to <strong class="js-jazzcash">+92 320 7408573</strong>.</p></div>
           </li>
           <li class="glass step" data-reveal>
             <span class="step__num">3</span>
-            <div><h3>Send an SMS</h3><p>Text us your payment confirmation (transaction ID) and your Gmail address.</p></div>
+            <div><h3>Confirm by SMS</h3><p>Send an SMS with the bundle name, your transaction ID and your Gmail address.</p></div>
           </li>
           <li class="glass step" data-reveal>
             <span class="step__num">4</span>
-            <div><h3>Get private access</h3><p>We share your PDF privately on Google Drive with your Gmail.</p></div>
+            <div><h3>Get private access</h3><p>We share your PDFs on Google Drive with your Gmail. Open them from the Drive app.</p></div>
           </li>
         </ol>
       </div>
@@ -140,37 +199,47 @@
     <!-- EDIT: change questions and answers freely. Copy one <details> block to add more. -->
     <section class="section" id="faq">
       <div class="wrap wrap--narrow">
+        <p class="section__kicker" data-reveal>Good to know</p>
         <h2 class="section__title" data-reveal>Common <span class="grad">Questions</span></h2>
         <details class="glass faq" data-reveal>
-          <summary>How do I receive my PDF?</summary>
-          <p>After we confirm your payment, we share the file with your Gmail address on Google Drive. You open it from the Drive app or Gmail on your phone.</p>
+          <summary>What exactly do I get in a bundle?</summary>
+          <p>Each course bundle (graphic designing, video editing, MS Office, accounting, ethical hacking, basic computer and mobile software) contains 8-10 PDFs on that single topic. You get all of them in one private Google Drive folder.</p>
         </details>
         <details class="glass faq" data-reveal>
-          <summary>How long does it take?</summary>
-          <p>We reply as soon as we can after your SMS. Please be patient if it is late at night.</p>
+          <summary>How do I receive my PDFs?</summary>
+          <p>After your payment is confirmed, we share the folder with your Gmail address. It appears in the Google Drive app and in your Gmail notifications.</p>
+        </details>
+        <details class="glass faq" data-reveal>
+          <summary>How long does delivery take?</summary>
+          <p>We reply as soon as we see your SMS. Please allow some extra time late at night.</p>
         </details>
         <details class="glass faq" data-reveal>
           <summary>Which Gmail address should I send?</summary>
-          <p>Send the Gmail account you use on your phone, so the Drive file opens directly for you.</p>
+          <p>Send the Gmail account you use on your phone, so the Drive folder opens directly for you. Double-check the spelling before sending.</p>
         </details>
         <details class="glass faq" data-reveal>
-          <summary>I paid but made a mistake in my SMS. What now?</summary>
-          <p>Just send a new SMS with the product name, your transaction ID and your Gmail again.</p>
+          <summary>I made a mistake in my SMS. What now?</summary>
+          <p>Just send a new SMS with the bundle name, your transaction ID and your Gmail again.</p>
         </details>
         <details class="glass faq" data-reveal>
-          <summary>Can I share the PDF with friends?</summary>
-          <p>The files are for your personal learning only. Sharing them publicly or reselling them is not allowed.</p>
+          <summary>Can I share the PDFs with friends?</summary>
+          <p>The files are for your own learning. Sharing or reselling them is not allowed.</p>
+        </details>
+        <details class="glass faq" data-reveal>
+          <summary>Is the ethical hacking bundle safe and legal?</summary>
+          <p>Yes. It teaches security testing for learning and authorised practice only. Always use these skills legally and only on systems you own or have written permission to test.</p>
         </details>
       </div>
     </section>
 
     <!-- ============ CONTACT ============ -->
-    <section class="section" id="contact">
+    <section class="section section--alt" id="contact">
       <div class="wrap wrap--narrow">
+        <p class="section__kicker" data-reveal>Need help choosing?</p>
         <h2 class="section__title" data-reveal>Contact <span class="grad">Us</span></h2>
         <div class="glass contact" data-reveal>
-          <p>Questions before you buy? Send us an SMS.</p>
-          <p class="contact__num"><span class="js-sms">YOUR_SMS_NUMBER</span></p>
+          <p>Not sure which bundle fits you? Send us an SMS and tell us your goal.</p>
+          <p class="contact__num js-sms">+92 320 7408573</p>
           <a class="btn btn--primary js-sms-link" href="#contact">Send SMS</a>
         </div>
       </div>
@@ -178,9 +247,22 @@
   </main>
 
   <footer class="footer">
-    <div class="wrap">
+    <div class="wrap footer__grid">
+      <div>
+        <a href="#top" class="logo"><span class="logo__mark" aria-hidden="true">&#9670;</span> Skill Vault</a>
+        <p class="footer__about">Complete skill bundles in PDF for students and professionals. Learn, build and earn.</p>
+      </div>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#solutions">Solutions</a>
+        <a href="#products">Products</a>
+        <a href="#how">How to Buy</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="wrap footer__bottom">
       <p>&copy; <span id="year">2026</span> Skill Vault. All rights reserved.</p>
-      <p class="footer__small">Digital products are delivered privately through Google Drive.</p>
+      <p>Digital products are delivered privately through Google Drive. Files are for personal learning only.</p>
     </div>
   </footer>
 
@@ -189,8 +271,9 @@
     <div class="modal__backdrop" data-close></div>
     <div class="modal__box glass" role="dialog" aria-modal="true" aria-labelledby="mTitle" tabindex="-1">
       <button class="modal__close" data-close aria-label="Close">&times;</button>
-      <p class="eyebrow">Buying</p>
+      <p class="eyebrow">Order summary</p>
       <h3 id="mTitle"></h3>
+      <p class="modal__bundle" id="mBundle"></p>
       <p class="modal__price" id="mPrice"></p>
 
       <div class="modal__row">
@@ -206,7 +289,8 @@
 
       <ol class="modal__steps">
         <li>Send <strong id="mAmount"></strong> to the JazzCash number above.</li>
-        <li>Send us an SMS with the product name, your transaction ID and your Gmail address.</li>
+        <li>Send an SMS with the bundle name, your transaction ID and your Gmail address. The button below fills in the message for you.</li>
+        <li>We share your PDFs privately on Google Drive.</li>
       </ol>
 
       <a class="btn btn--primary btn--block" id="smsBtn" href="#">Send SMS</a>

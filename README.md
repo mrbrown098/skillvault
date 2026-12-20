@@ -1,100 +1,146 @@
 # Skill Vault
 
-Skill Vault is a small online shop for digital PDF books and courses. This repository is a **static website** (plain HTML, CSS and JavaScript) hosted free on **GitHub Pages**. There is no backend and no build step.
+**Complete skill bundles in PDF for students and professionals.**
 
-**Live address (after you turn on GitHub Pages):** https://mrbrown098.github.io/skillvault/
+Skill Vault is a lightweight storefront for digital learning bundles: graphic designing, video editing, MS Office, accounting, ethical hacking, computer basics, mobile software, machine learning, trading and more. Each course bundle packages **8-10 focused PDFs** on a single topic.
 
----
+The site is a fully static web application (HTML, CSS, vanilla JavaScript). It needs no server, no database and no build step, and it is hosted for free on GitHub Pages.
 
-## Files
-
-| File | What it is |
-|---|---|
-| `index.html` | The page: sections, text, FAQ |
-| `css/style.css` | Colors and layout (colors are variables at the top) |
-| `js/main.js` | **Your numbers and products live here** (top of the file) |
-| `js/scene.js` | The 3D hero scene (Three.js from a CDN) |
-| `assets/` | Favicon, app icon, WhatsApp share image |
-| `tools/qr.html` | Small page that makes a QR code of your website |
+**Live site:** https://mrbrown098.github.io/skillvault/
 
 ---
 
-## What you must edit
+## Table of contents
 
-### 1. Your JazzCash and SMS numbers: `js/main.js`
-Open `js/main.js`. At the very top, find `CONFIG`:
+1. [Features](#features)
+2. [Project structure](#project-structure)
+3. [Configuration](#configuration)
+4. [Deployment](#deployment)
+5. [Order and delivery workflow](#order-and-delivery-workflow)
+6. [Security and privacy](#security-and-privacy)
+7. [Search visibility (SEO)](#search-visibility-seo)
+8. [QR code](#qr-code)
+9. [Performance and resilience](#performance-and-resilience)
+10. [Local development](#local-development)
 
-```js
-var CONFIG = {
-  jazzcashNumber: "YOUR_JAZZCASH_NUMBER",
-  smsNumber: "YOUR_SMS_NUMBER",
-  currency: "Rs."
-};
+---
+
+## Features
+
+- **Goal-based navigation.** Visitors start from the problem they want to solve and land on the right bundles.
+- **Product catalogue with category filters,** generated from a single data array.
+- **Manual order flow.** A purchase popup shows price, JazzCash and SMS numbers, one-tap copy buttons and a pre-filled SMS.
+- **3D hero scene** (Three.js) that reacts to mouse, touch and device tilt.
+- **Mobile first,** tested at 360 px width, with scroll animations and glass-style UI.
+- **Search-engine ready:** meta tags, Open Graph, structured data, sitemap and robots.txt.
+- **Resilient by design:** the site works fully without the 3D scene, without JavaScript-heavy features, and on slow connections.
+
+## Project structure
+
 ```
-Replace `YOUR_JAZZCASH_NUMBER` and `YOUR_SMS_NUMBER`. For `smsNumber` use digits only, for example `03001234567`, so the Send SMS button works on every phone. The numbers appear automatically in the buy popup, the How to Buy section and the Contact section.
+skillvault/
+├── index.html          Page markup and copy
+├── css/style.css       Design system and layout (colours are CSS variables)
+├── js/
+│   ├── main.js         Configuration, products, filters, order popup
+│   └── scene.js        3D hero scene (loads Three.js from a CDN)
+├── assets/             Favicon, app icon, social sharing image
+├── tools/qr.html       QR code generator for the live address
+├── 404.html            Custom not-found page
+├── robots.txt          Crawler rules
+└── sitemap.xml         Sitemap for search engines
+```
 
-### 2. Product prices and descriptions: `js/main.js`
-Right under `CONFIG` is the `PRODUCTS` list. Each product has `title`, `description` and `price` (a number only). The prices there are placeholders. Card 5 is the Trading bundle with the "Best Value" badge. Card 6 is the empty placeholder: change its text and price, then change `placeholder: true` to `placeholder: false` (or delete that line) to turn on its Buy button.
+## Configuration
 
-### 3. FAQ text: `index.html`
-Search for `id="faq"`. Each question is one `<details>` block. Copy a block to add another.
+All business details live at the top of **`js/main.js`**.
 
-### 4. Share link address (optional): `index.html`
-The two lines with `og:url` and `og:image` near the top use `https://mrbrown098.github.io/skillvault/`. Change them only if your live address is different.
+| What | Where | Current value |
+|---|---|---|
+| JazzCash number | `CONFIG.jazzcashNumber` | `+923207408573` |
+| SMS number | `CONFIG.smsNumber` | `+923207408573` |
+| Currency label | `CONFIG.currency` | `Rs.` |
+| Live site address | `CONFIG.siteUrl` | `https://mrbrown098.github.io/skillvault/` |
+| Product names, descriptions, bullet points | `PRODUCTS[].title / description / includes` | see file |
+| Bundle size text | `PRODUCTS[].pdfs` | `8-10 PDFs` (blank shows "PDF bundle") |
+| **Prices** | `PRODUCTS[].price` | **placeholders, set your own** |
+| Filter categories | `CATEGORIES` | see file |
 
----
+Other places to review:
 
-## Turn on GitHub Pages (from a phone)
+- **FAQ:** the `#faq` section in `index.html`.
+- **Site address:** if the live URL changes, update `og:url`, `og:image` and `canonical` in `index.html`, plus `robots.txt` and `sitemap.xml`.
+- **Bullet points** on each product card should always match what is actually inside the PDFs.
 
-1. Open **github.com** in your phone browser and sign in. If you see the mobile layout, tap the menu and choose **Desktop site** (in Chrome: the three dots, then *Desktop site*).
-2. Open your repository **mrbrown098/skillvault**.
-3. Tap **Settings** (the tab with a gear, you may need to scroll the tab bar sideways).
-4. In the left menu, tap **Pages**.
-5. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-6. Under **Branch**, choose **main** and the folder **/ (root)**, then tap **Save**.
-7. Wait 1 to 3 minutes and refresh the Pages screen. A green box says **Your site is live at ...**. Tap the link.
+To add a product, copy any block in the `PRODUCTS` array, change its values and save. Set `placeholder: true` to show a "coming soon" card.
 
-Whenever you change a file and commit it, the site updates by itself in about a minute.
+## Deployment
 
-### Editing a file on your phone
-Open the file in the repository, tap the pencil icon, change the text, tap **Commit changes**, then **Commit** again. Be careful to keep the quotes `"` and commas `,` exactly as they are.
+The repository is deployed with **GitHub Pages**.
 
----
+1. Open the repository on GitHub and go to **Settings > Pages**.
+2. Under **Build and deployment**, set **Source** to *Deploy from a branch*.
+3. Select branch **main** and folder **/ (root)**, then **Save**.
+4. After one to three minutes the live address appears at the top of the same page.
 
-## Privacy and security (important)
+Every commit to `main` redeploys the site automatically.
 
-**Never upload the PDF files to this repository.** A public repository shows every file inside it to the whole world, and anyone could download your books for free.
+> **Working from a phone?** In your mobile browser choose *Desktop site*, then follow the same steps. Files can be edited directly on GitHub with the pencil icon, followed by **Commit changes**.
 
-- The PDFs stay in your **Google Drive**.
-- After a customer pays, share the file **manually** with that customer's Gmail address (Drive: Share, add the Gmail, set to *Viewer*). Turn off "Editors can share" if you want to limit forwarding.
-- Never set a Drive file to "Anyone with the link" for paid products.
-- This website only contains images, text and prices.
-- Your JazzCash and SMS numbers are visible to visitors on purpose. Never put passwords, PINs or banking details in any file here.
+## Order and delivery workflow
 
----
+Payments are handled manually, with no payment gateway or customer data stored on the site.
 
-## Make a QR code for your website
+1. The customer taps **Buy now** on a bundle.
+2. The popup shows the price, the JazzCash number and the SMS number.
+3. The customer pays by JazzCash and sends an SMS (pre-filled) with the bundle name, transaction ID and Gmail address.
+4. After verifying the payment, share the Google Drive folder with that Gmail address as **Viewer**.
 
-Once the site is live you can make a printable QR code. Two easy ways:
+## Security and privacy
 
-**Option A: use the built-in tool (works on a phone)**
-1. Open `https://mrbrown098.github.io/skillvault/tools/qr.html`
-2. Check that the address in the box is your live address, then tap **Make QR**.
-3. Tap **Download PNG**. The image is 600 x 600 pixels with strong error correction, good for printing.
+**Never commit PDF files to this repository.** A public repository exposes every file in it to anyone on the internet.
 
-**Option B: use any free QR website**
-Search for a free "QR code generator", choose **URL / Website**, paste your live address and download the image.
+- PDFs stay in Google Drive and are shared individually with each paying customer's Gmail.
+- Do not use "Anyone with the link" on paid files.
+- Consider disabling "Editors can change permissions and share" on shared folders.
+- The website only contains text, images and prices. The JazzCash and SMS numbers are public by design. Never add passwords, PINs or other private data to any file.
 
-**Printing tips:** print at least 3 x 3 cm, use dark code on a white background, leave a white border around it, and test it with a phone camera before printing many copies.
+## Search visibility (SEO)
 
----
+The site is prepared to be discovered organically:
 
-## About the 3D scene and performance
+- Descriptive title, meta description and keywords, plus a canonical URL.
+- Open Graph and Twitter card tags for clean WhatsApp and social previews (`assets/og-image.png`).
+- JSON-LD structured data for the organisation and every product, generated from the `PRODUCTS` array.
+- `sitemap.xml` and `robots.txt`.
 
-- The 3D hero uses Three.js loaded from a CDN **after** the page is ready, so text and products appear first.
-- If the CDN cannot load, WebGL is missing, or anything fails, the hero shows a gradient background and the rest of the site works normally.
-- Weak phones get fewer 3D objects and particles. If the phone is slow or the visitor has Data Saver or a 2G connection, the 3D part is skipped.
-- The animation pauses when the tab is hidden or the hero is off screen, and it is turned into a still image when the device asks for reduced motion.
+Recommended one-time step: add the site to [Google Search Console](https://search.google.com/search-console) and submit `https://mrbrown098.github.io/skillvault/sitemap.xml` so Google indexes it faster.
 
-## Testing locally
-Open `index.html` in a browser, or run `python3 -m http.server` in this folder and visit `http://localhost:8000`.
+## QR code
+
+After the site is live:
+
+1. Open `https://mrbrown098.github.io/skillvault/tools/qr.html`.
+2. Confirm the address and tap **Make QR**, then **Download PNG** (600 x 600 px, high error correction).
+
+Printing guidance: at least 3 x 3 cm, dark code on a white background, keep a white margin around it and test with a phone camera before printing in bulk. Any free QR generator also works.
+
+## Performance and resilience
+
+- Three.js is loaded only after the page has finished loading, so content appears first.
+- If the CDN, WebGL or the 3D scene fails, the hero falls back to a CSS gradient and all other features keep working.
+- Low-end devices get fewer 3D objects and particles. Slow (2G) connections and Data Saver users skip the 3D scene entirely.
+- The animation pauses when the tab is hidden or the hero is off-screen, and honours the `prefers-reduced-motion` setting.
+
+## Local development
+
+No installation is required. Open `index.html` in a browser, or serve the folder:
+
+```bash
+python3 -m http.server 8000
+# then visit http://localhost:8000
+```
+
+## License
+
+See [LICENSE](LICENSE).
