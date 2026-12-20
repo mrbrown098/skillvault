@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#050816">
+  <title>Skill Vault QR Maker</title>
+  <style>
+    body{margin:0;min-height:100vh;display:grid;place-items:center;padding:1rem;font-family:system-ui,Arial,sans-serif;background:#050816;color:#e8ecff}
+    .box{width:100%;max-width:380px;text-align:center}
+    input{width:100%;padding:.8rem;border-radius:10px;border:1px solid #394070;background:#0b1030;color:#fff;font-size:1rem;box-sizing:border-box}
+    button{margin:.6rem .2rem;padding:.8rem 1.3rem;border:0;border-radius:999px;font-size:1rem;font-weight:600;color:#fff;background:linear-gradient(90deg,#2f7bff,#8b5cf6)}
+    #qr{background:#fff;padding:16px;border-radius:14px;display:inline-block;margin-top:1rem;min-height:232px;min-width:232px}
+    p{color:#9aa3c7;font-size:.9rem}
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Skill Vault QR Maker</h1>
+    <p>Type or paste your live website address, then tap Make QR.</p>
+    <!-- EDIT (optional): change the default address below if your site address is different -->
+    <input id="url" type="url" value="https://mrbrown098.github.io/skillvault/" inputmode="url" autocapitalize="off" autocomplete="off">
+    <button id="make" type="button">Make QR</button>
+    <div><div id="qr"></div></div>
+    <button id="save" type="button">Download PNG</button>
+    <p id="msg" role="status"></p>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script>
+    (function () {
+      var holder = document.getElementById("qr"), msg = document.getElementById("msg"), qr = null;
+      function make() {
+        var url = document.getElementById("url").value.trim();
+        msg.textContent = "";
+        if (!window.QRCode) { msg.textContent = "The QR library could not load. Check your internet and reload."; return; }
+        if (!/^https?:\/\//i.test(url)) { msg.textContent = "The address must start with https://"; return; }
+        holder.innerHTML = "";
+        // 600px, high error correction: good for printing on posters and cards
+        qr = new QRCode(holder, { text: url, width: 600, height: 600, correctLevel: QRCode.CorrectLevel.H });
+        holder.querySelectorAll("canvas,img").forEach(function (el) { el.style.width = "200px"; el.style.height = "200px"; });
+      }
+      document.getElementById("make").addEventListener("click", make);
+      document.getElementById("save").addEventListener("click", function () {
+        var c = holder.querySelector("canvas"), i = holder.querySelector("img");
+        var src = c ? c.toDataURL("image/png") : (i ? i.src : "");
+        if (!src) { msg.textContent = "Tap Make QR first."; return; }
+        var a = document.createElement("a"); a.href = src; a.download = "skill-vault-qr.png";
+        document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      });
+      make();
+    })();
+  </script>
+</body>
+</html>

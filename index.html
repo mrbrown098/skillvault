@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Skill Vault | PDF Books &amp; Courses for Students</title>
+  <meta name="description" content="Skill Vault sells affordable PDF books and courses: business, computer science, cyber security, machine learning and trading. Student friendly prices.">
+  <meta name="theme-color" content="#050816">
+
+  <!-- Open Graph (WhatsApp / Facebook sharing).
+       EDIT: if your live address is different, change the two URLs below. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Skill Vault">
+  <meta property="og:title" content="Skill Vault | PDF Books &amp; Courses for Students">
+  <meta property="og:description" content="Learn business, computer science, cyber security, machine learning and trading with affordable PDF books.">
+  <meta property="og:url" content="https://mrbrown098.github.io/skillvault/">
+  <meta property="og:image" content="https://mrbrown098.github.io/skillvault/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+
+  <!-- Fonts (display=swap so text shows immediately on slow internet) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#products">Skip to products</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <div class="wrap nav__inner">
+      <a href="#top" class="logo" aria-label="Skill Vault home">
+        <span class="logo__mark" aria-hidden="true">&#9670;</span> Skill Vault
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks" aria-label="Main">
+        <a href="#products">Products</a>
+        <a href="#how">How to Buy</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <!-- The gradient on .hero is the fallback: it is always visible,
+         and the 3D canvas is drawn on top only if WebGL + Three.js work. -->
+    <section class="hero" id="hero">
+      <canvas id="scene" aria-hidden="true"></canvas>
+      <div class="wrap hero__content">
+        <p class="eyebrow" data-reveal>Digital books &amp; courses</p>
+        <h1 data-reveal>Unlock Skills That <span class="grad">Pay You Back</span></h1>
+        <p class="hero__tag" data-reveal>Business, computer science, cyber security, machine learning and trading. Learn from PDF books at student friendly prices, at your own pace.</p>
+        <div class="hero__cta" data-reveal>
+          <a class="btn btn--primary" href="#products">Browse Products</a>
+          <a class="btn btn--ghost" href="#how">How to Buy</a>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#why" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ============ WHY ============ -->
+    <section class="section" id="why">
+      <div class="wrap">
+        <h2 class="section__title" data-reveal>Why <span class="grad">Skill Vault</span></h2>
+        <div class="grid grid--4">
+          <article class="glass tile" data-reveal>
+            <div class="tile__icon" aria-hidden="true">&#9889;</div>
+            <h3>Fast Access</h3>
+            <p>Get your private PDF link soon after your payment is confirmed.</p>
+          </article>
+          <article class="glass tile" data-reveal>
+            <div class="tile__icon" aria-hidden="true">&#127891;</div>
+            <h3>Student Friendly Prices</h3>
+            <p>Low prices made for students, so learning never feels out of reach.</p>
+          </article>
+          <article class="glass tile" data-reveal>
+            <div class="tile__icon" aria-hidden="true">&#128214;</div>
+            <h3>Learn At Your Pace</h3>
+            <p>Read on your phone anytime. No deadlines, no pressure.</p>
+          </article>
+          <article class="glass tile" data-reveal>
+            <div class="tile__icon" aria-hidden="true">&#128274;</div>
+            <h3>Private &amp; Secure</h3>
+            <p>Files are shared only with your Gmail address, never posted publicly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTS ============ -->
+    <!-- Cards are generated from the PRODUCTS array in js/main.js -->
+    <section class="section" id="products">
+      <div class="wrap">
+        <h2 class="section__title" data-reveal>Our <span class="grad">Products</span></h2>
+        <p class="section__sub" data-reveal>Tap Buy on any product to see how to pay and get your PDF.</p>
+        <div class="grid grid--products" id="productGrid">
+          <!-- Shown only if JavaScript is blocked -->
+          <noscript><p class="glass" style="padding:1rem">Please enable JavaScript to see products, or send us an SMS to ask for the list.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW TO BUY ============ -->
+    <section class="section" id="how">
+      <div class="wrap">
+        <h2 class="section__title" data-reveal>How to <span class="grad">Buy</span></h2>
+        <ol class="steps">
+          <li class="glass step" data-reveal>
+            <span class="step__num">1</span>
+            <div><h3>Choose a book</h3><p>Pick the product you want and tap <strong>Buy</strong>.</p></div>
+          </li>
+          <li class="glass step" data-reveal>
+            <span class="step__num">2</span>
+            <div><h3>Send payment</h3><p>Send the price to our JazzCash number: <strong class="js-jazzcash">YOUR_JAZZCASH_NUMBER</strong></p></div>
+          </li>
+          <li class="glass step" data-reveal>
+            <span class="step__num">3</span>
+            <div><h3>Send an SMS</h3><p>Text us your payment confirmation (transaction ID) and your Gmail address.</p></div>
+          </li>
+          <li class="glass step" data-reveal>
+            <span class="step__num">4</span>
+            <div><h3>Get private access</h3><p>We share your PDF privately on Google Drive with your Gmail.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <!-- EDIT: change questions and answers freely. Copy one <details> block to add more. -->
+    <section class="section" id="faq">
+      <div class="wrap wrap--narrow">
+        <h2 class="section__title" data-reveal>Common <span class="grad">Questions</span></h2>
+        <details class="glass faq" data-reveal>
+          <summary>How do I receive my PDF?</summary>
+          <p>After we confirm your payment, we share the file with your Gmail address on Google Drive. You open it from the Drive app or Gmail on your phone.</p>
+        </details>
+        <details class="glass faq" data-reveal>
+          <summary>How long does it take?</summary>
+          <p>We reply as soon as we can after your SMS. Please be patient if it is late at night.</p>
+        </details>
+        <details class="glass faq" data-reveal>
+          <summary>Which Gmail address should I send?</summary>
+          <p>Send the Gmail account you use on your phone, so the Drive file opens directly for you.</p>
+        </details>
+        <details class="glass faq" data-reveal>
+          <summary>I paid but made a mistake in my SMS. What now?</summary>
+          <p>Just send a new SMS with the product name, your transaction ID and your Gmail again.</p>
+        </details>
+        <details class="glass faq" data-reveal>
+          <summary>Can I share the PDF with friends?</summary>
+          <p>The files are for your personal learning only. Sharing them publicly or reselling them is not allowed.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="wrap wrap--narrow">
+        <h2 class="section__title" data-reveal>Contact <span class="grad">Us</span></h2>
+        <div class="glass contact" data-reveal>
+          <p>Questions before you buy? Send us an SMS.</p>
+          <p class="contact__num"><span class="js-sms">YOUR_SMS_NUMBER</span></p>
+          <a class="btn btn--primary js-sms-link" href="#contact">Send SMS</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>&copy; <span id="year">2026</span> Skill Vault. All rights reserved.</p>
+      <p class="footer__small">Digital products are delivered privately through Google Drive.</p>
+    </div>
+  </footer>
+
+  <!-- ============ BUY POPUP ============ -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box glass" role="dialog" aria-modal="true" aria-labelledby="mTitle" tabindex="-1">
+      <button class="modal__close" data-close aria-label="Close">&times;</button>
+      <p class="eyebrow">Buying</p>
+      <h3 id="mTitle"></h3>
+      <p class="modal__price" id="mPrice"></p>
+
+      <div class="modal__row">
+        <span class="label">JazzCash number</span>
+        <div class="modal__val"><strong id="mJazz"></strong>
+          <button class="btn btn--small" type="button" id="copyJazz">Copy number</button></div>
+      </div>
+      <div class="modal__row">
+        <span class="label">SMS number</span>
+        <div class="modal__val"><strong id="mSms"></strong>
+          <button class="btn btn--small" type="button" id="copySms">Copy number</button></div>
+      </div>
+
+      <ol class="modal__steps">
+        <li>Send <strong id="mAmount"></strong> to the JazzCash number above.</li>
+        <li>Send us an SMS with the product name, your transaction ID and your Gmail address.</li>
+      </ol>
+
+      <a class="btn btn--primary btn--block" id="smsBtn" href="#">Send SMS</a>
+      <p class="modal__note" id="copyNote" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <!-- main.js runs first so products, popup and menu work even if the 3D part never loads.
+       scene.js loads Three.js from a CDN by itself (with a timeout). If anything
+       fails, the gradient background in the hero simply stays. -->
+  <script src="js/main.js" defer></script>
+  <script src="js/scene.js" defer></script>
+</body>
+</html>
