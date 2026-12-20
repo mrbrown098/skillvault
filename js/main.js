@@ -35,7 +35,7 @@ var CATEGORIES = [
      includes    - up to 4 short bullet points ("what you learn")
      pdfs        - text shown as the bundle size, e.g. "8-10 PDFs"
                    (leave "" to show a generic "PDF bundle")
-     price       - number only. !!! PLACEHOLDER PRICES: CHANGE THEM !!!
+     price       - number only. prices in PKR, edit any time
      icon        - any emoji
      badge       - optional label such as "Best Value"
      special     - true = gold highlighted card
@@ -48,7 +48,7 @@ var PRODUCTS = [
     description: "A practical guide to starting a low-cost business around recycling, resale and reuse. Built for people who want extra income with very little capital.",
     includes: ["Low-investment business ideas", "Sourcing and selling materials", "Pricing and profit basics", "Growing from side income to a business"],
     pdfs: "",
-    price: 500,
+    price: 6000,
     icon: "\u267B\uFE0F"
   },
   {
@@ -57,7 +57,7 @@ var PRODUCTS = [
     description: "Eight trading PDFs in one structured pack, from market basics to risk management and trading psychology. The most complete set in our library.",
     includes: ["Market and chart fundamentals", "Technical analysis methods", "Risk and money management", "Trading psychology and discipline"],
     pdfs: "8 PDFs",
-    price: 1500,
+    price: 15000,
     icon: "\uD83D\uDCC8",
     badge: "Best Value",
     special: true
@@ -68,7 +68,7 @@ var PRODUCTS = [
     description: "Learn how money is recorded, tracked and reported. A clear path from bookkeeping basics to financial statements for students, shop owners and job seekers.",
     includes: ["Bookkeeping and double entry", "Ledgers, trial balance, statements", "Inventory, payroll and tax basics", "Practical examples for small business"],
     pdfs: "8-10 PDFs",
-    price: 800,
+    price: 7500,
     icon: "\uD83E\uDDFE"
   },
   {
@@ -77,7 +77,7 @@ var PRODUCTS = [
     description: "The core ideas behind modern computing, explained in order: programming logic, data structures, how computers work and how software is built.",
     includes: ["Programming fundamentals", "Data structures and algorithms", "Operating systems and networks", "Databases and software basics"],
     pdfs: "",
-    price: 600,
+    price: 8000,
     icon: "\uD83D\uDCBB"
   },
   {
@@ -86,7 +86,7 @@ var PRODUCTS = [
     description: "A defensive introduction to cyber security. Understand common threats and learn how to protect accounts, devices and networks.",
     includes: ["Threats, attacks and defences", "Passwords, accounts and privacy", "Network and web security basics", "Security careers and certifications"],
     pdfs: "",
-    price: 700,
+    price: 8500,
     icon: "\uD83D\uDEE1\uFE0F"
   },
   {
@@ -95,7 +95,7 @@ var PRODUCTS = [
     description: "A structured course for learning how systems are tested and secured, with a strong focus on legal, authorised practice and responsible use.",
     includes: ["Penetration testing methodology", "Reconnaissance and scanning", "Web and network vulnerabilities", "Lab setup, tools and legal ethics"],
     pdfs: "8-10 PDFs",
-    price: 1200,
+    price: 12500,
     icon: "\uD83D\uDD10"
   },
   {
@@ -104,7 +104,7 @@ var PRODUCTS = [
     description: "Start with machine learning without the confusion. Concepts, maths and first models, presented in a beginner friendly order.",
     includes: ["Core ML concepts and workflow", "Essential maths and statistics", "Python for data work", "Building and evaluating models"],
     pdfs: "",
-    price: 800,
+    price: 9000,
     icon: "\uD83E\uDDE0"
   },
   {
@@ -113,7 +113,7 @@ var PRODUCTS = [
     description: "Get real value from the phone in your pocket. Learn the most useful mobile apps and tools for work, study, design and earning.",
     includes: ["Productivity and office apps", "Mobile photo and video editing", "File, cloud and document tools", "Using apps for freelance work"],
     pdfs: "8-10 PDFs",
-    price: 700,
+    price: 7000,
     icon: "\uD83D\uDCF1"
   },
   {
@@ -122,7 +122,7 @@ var PRODUCTS = [
     description: "Learn design from the ground up: layout, colour, typography and branding, plus the tools professionals use to deliver client-ready work.",
     includes: ["Design principles and colour theory", "Typography and layout", "Logo and brand identity", "Photoshop, Illustrator and Canva workflows"],
     pdfs: "8-10 PDFs",
-    price: 1000,
+    price: 10000,
     icon: "\uD83C\uDFA8"
   },
   {
@@ -131,7 +131,7 @@ var PRODUCTS = [
     description: "Turn raw footage into polished videos. Covers editing fundamentals and complete workflows for social media, YouTube and client projects.",
     includes: ["Editing basics and storytelling", "Cuts, transitions and pacing", "Audio, colour and text effects", "Exporting for YouTube and social media"],
     pdfs: "8-10 PDFs",
-    price: 1000,
+    price: 11000,
     icon: "\uD83C\uDFAC"
   },
   {
@@ -140,7 +140,7 @@ var PRODUCTS = [
     description: "Master the tools every office and classroom expects: Word, Excel, PowerPoint and more, taught step by step with practical exercises.",
     includes: ["Word: documents and formatting", "Excel: formulas, tables and charts", "PowerPoint: professional slides", "Productivity shortcuts and tips"],
     pdfs: "8-10 PDFs",
-    price: 700,
+    price: 6500,
     icon: "\uD83D\uDCCA"
   },
   {
@@ -149,7 +149,7 @@ var PRODUCTS = [
     description: "Everything a beginner needs to use a computer with confidence: from the very first click to files, internet, email and everyday software.",
     includes: ["Computer parts and how they work", "Windows, files and folders", "Internet, email and online safety", "Typing and everyday software"],
     pdfs: "8-10 PDFs",
-    price: 500,
+    price: 5500,
     icon: "\uD83D\uDDA5\uFE0F"
   }
 ];
